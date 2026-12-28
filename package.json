@@ -1,0 +1,14 @@
+{
+  "name": "pack-canary-training-package",
+  "version": "0.0.0",
+  "description": "Local exercise only. Install Pack Canary by copying its Chainguard workflow.",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.invalid/"
+  },
+  "scripts": {
+    "demo": "node demo/rehearse.mjs",
+    "test": "node tools/bundle.mjs --check && node --test tests/check.test.mjs",
+    "bundle": "node tools/bundle.mjs"
+  }
+}
