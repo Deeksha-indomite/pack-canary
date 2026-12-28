@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024" role="img" aria-labelledby="title desc">
+ <title id="title">Pack Canary</title>
+ <desc id="desc">A gold chess queen with a canary cut out of her base. Its wing forms a check mark.</desc>
+ <g fill="#FFC52A">
+  <g id="coronet">
+   <circle cx="91" cy="113" r="19"/>
+   <circle cx="155" cy="78" r="21"/>
+   <circle cx="256" cy="42" r="26"/>
+   <circle cx="357" cy="78" r="21"/>
+   <circle cx="421" cy="113" r="19"/>
+   <path d="M148 199Q130 163 84 118L93 110Q125 135 154 132Q159 114 149 78L160 76Q176 107 206 120Q229 100 250 43H262Q283 100 306 120Q336 107 352 76L363 78Q353 114 358 132Q387 135 419 110L428 118Q382 163 364 199Z"/>
+  </g>
+  <rect id="collar" x="135" y="206" width="242" height="30" rx="15"/>
+  <path id="queen" fill-rule="evenodd" d="M160 243H352C305 301 393 371 406 446H106C119 371 207 301 160 243Z
+    M160 429L181 386L176 335L232 346C235 290 293 265 317 315L341 329L319 339C314 393 261 429 203 411Z"/>
+  <circle id="eye" cx="290" cy="318" r="11"/>
+  <path id="wing" d="M173 346L212 386L264 364" fill="none" stroke="#FFC52A" stroke-width="15" stroke-linejoin="round"/>
+  <path id="foot" d="M110 453H402C419 453 429 467 429 482Q429 496 416 496H96Q83 496 83 482C83 467 93 453 110 453Z"/>
+ </g>
+</svg>
